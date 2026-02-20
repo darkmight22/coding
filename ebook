@@ -1,0 +1,306 @@
+(Free E-Book Reading & Download Platform – Full Specification)
+🎯 PROJECT OVERVIEW
+
+Tumhe ek modern, dynamic, advanced aur completely FREE e-book website banani hai jisme users online read bhi kar sakte ho aur login ke baad download bhi.
+Website ka look premium app-like hona chahiye (Kindle / Netflix style), lekin tech stack 100% free hona chahiye.
+
+🧑‍💻 TECH STACK (MANDATORY)
+
+Backend: Python + Django
+
+Frontend: Django Templates + Tailwind CSS
+
+JS Libraries:
+
+PDF.js (PDF reader)
+
+epub.js (EPUB reader)
+
+Database: SQLite (start) → PostgreSQL (future ready)
+
+Auth: Django Auth + Email OTP
+
+Hosting: Free compatible (Render / Railway / PythonAnywhere)
+
+❌ Koi paid service use nahi karni
+❌ SMS OTP nahi (sirf Email OTP)
+
+📚 CONTENT TYPE
+
+📄 PDF
+
+📘 EPUB
+
+🎧 Audio books (future-ready, architecture support required)
+
+👥 USER ACCESS RULES
+👀 Guest User
+
+Bina login:
+
+Books browse kar sakta hai
+
+Limited preview read kar sakta hai (first N pages)
+
+Download ❌
+
+Full book ❌
+
+🔐 Logged-in User
+
+Full book read
+
+PDF / EPUB download
+
+Reading progress auto-save
+
+Dashboard access
+
+🔐 AUTHENTICATION SYSTEM
+
+Email + Password signup
+
+Email OTP verification mandatory
+
+OTP expiry (time-bound)
+
+Login ke bina:
+
+Download disabled
+
+Full reader locked
+
+👑 ADMIN RULES
+
+Sirf admin:
+
+Books upload karega
+
+Categories manage karega
+
+Preview page limit set karega (per book)
+
+Featured books select karega
+
+Ads enable/disable karega
+
+Users ko upload permission ❌
+
+🖥️ UI / UX REQUIREMENTS (VERY IMPORTANT)
+🎨 Overall Style
+
+Modern, card-based UI
+
+Dark + Light mode toggle
+
+Smooth but light animations
+
+Mobile-first responsive design
+
+🧭 Navigation
+Desktop
+
+Sticky top navbar
+
+Logo
+
+Search bar
+
+Categories
+
+Dark/Light toggle
+
+Login / Profile
+
+Mobile
+
+Bottom navigation bar
+
+Home
+
+Categories
+
+Search
+
+Profile / Library
+
+🏠 Homepage Layout
+
+Hero banner
+
+Featured books slider (carousel)
+
+Popular books section
+
+Latest books section
+
+Categories grid
+
+Footer
+
+📘 Book Card Design
+
+Balanced layout:
+
+Book cover
+
+Title (2-line clamp)
+
+Author
+
+Hover actions:
+
+Read preview
+
+Login to download
+
+Rounded corners, soft shadow, hover lift
+
+📖 Reader Page (MOST IMPORTANT)
+
+Fullscreen, distraction-free
+
+No ads inside reader
+
+Controls auto-hide:
+
+Next / Prev
+
+Page jump
+
+Dark / Light
+
+Mobile gestures:
+
+Swipe → page change
+
+Last-read position remember
+
+PDF → last page
+
+EPUB → last CFI
+
+✍️ Fonts
+
+Headings → Modern sans-serif (Inter / Poppins)
+
+Reading content → Serif (Lora / Merriweather)
+
+📊 DATABASE REQUIREMENTS (HIGH LEVEL)
+Book
+
+title
+
+author
+
+description
+
+category
+
+pdf_file
+
+epub_file
+
+audio_file (nullable)
+
+preview_pages
+
+is_featured
+
+views
+
+downloads
+
+created_at
+
+ReadingProgress
+
+user
+
+book
+
+last_page (PDF)
+
+last_cfi (EPUB)
+
+updated_at
+
+💰 MONETIZATION
+
+Google AdSense
+
+Ads placement:
+
+Homepage
+
+Category page
+
+Book detail page
+
+❌ Reader page me ads nahi honi chahiye
+
+📂 DJANGO STRUCTURE EXPECTATION
+
+base.html (global layout)
+
+Partial templates:
+
+navbar
+
+footer
+
+book card
+
+Reader page → standalone layout
+
+Clean separation:
+
+home
+
+books
+
+users
+
+⚡ PERFORMANCE & SECURITY
+
+Direct file URLs expose na ho
+
+Login check before download
+
+Lazy loading images
+
+SEO-friendly URLs
+
+Clean, readable code
+
+🎯 FINAL GOAL
+
+Result ek production-ready, scalable, clean UI, free e-book platform hona chahiye jo:
+
+Students
+
+Self-learners
+
+Book readers
+
+sab ke liye useful ho.
+
+🧠 IMPORTANT
+
+Overengineering nahi
+
+Paid services nahi
+
+UX compromise nahi
+
+✅ OUTPUT EXPECTATION
+
+Complete Django project
+
+Working reader
+
+Authentication with OTP
+
+Modern UI with dark/light mode
+
+Easily extendable for future paid features
